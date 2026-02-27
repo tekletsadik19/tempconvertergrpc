@@ -3,6 +3,7 @@ kind: Service
 metadata:
   name: envoy-service
 spec:
+  loadBalancerIP: "34.55.76.207" # Reserved static IP — never changes
   selector:
     app: envoy
   ports:
