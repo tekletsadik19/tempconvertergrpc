@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: REGION-docker.pkg.dev/PROJECT_ID/tempconv/frontend:v2
+          image: us-central1-docker.pkg.dev/project-5d7618af-c2a5-4076-a4e/tempconv-repo/frontend:v2
           ports:
             - containerPort: 80
           resources:

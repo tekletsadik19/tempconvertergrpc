@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: REGION-docker.pkg.dev/PROJECT_ID/tempconv/backend:v1
+          image: us-central1-docker.pkg.dev/project-5d7618af-c2a5-4076-a4e/tempconv-repo/backend:v2
           ports:
             - containerPort: 50051
               protocol: TCP
