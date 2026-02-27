@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package temperature;
+
+option go_package = "tempconv/backend/gen;temperature";
+
+// The temperature conversion service
+service TemperatureService {
+  rpc CelsiusToFahrenheit (TempRequest) returns (TempResponse);
+  rpc FahrenheitToCelsius (TempRequest) returns (TempResponse);
+}
+
+// Request: a single temperature value
+message TempRequest {
+  double value = 1;
+}
+
+// Response: input echoed back + converted output
+message TempResponse {
+  double input  = 1;
+  double output = 2;
+}
