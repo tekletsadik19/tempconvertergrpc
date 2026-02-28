@@ -45,7 +45,7 @@ class _TempConvPageState extends State<TempConvPage>
   )..repeat(reverse: true);
 
   late final TemperatureServiceClient _client = TemperatureServiceClient(
-    GrpcWebClientChannel.xhr(Uri.parse('http://34.55.76.207:8080')),
+    GrpcWebClientChannel.xhr(Uri.parse('http://136.116.157.32:8080')),
   );
 
   @override
